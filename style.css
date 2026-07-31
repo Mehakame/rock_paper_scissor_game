@@ -1,0 +1,141 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: linear-gradient(135deg, #0f172a, #151516, #7c3aed);
+    color: #ffffff;
+}
+
+h1 {
+    margin-bottom: 24px;
+    font-size: 2.5rem;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+#game {
+    width: min(520px, 90vw);
+    padding: 20px;
+    margin-bottom: 24px;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.15);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    backdrop-filter: blur(8px);
+}
+
+#player-choice,
+#computer-choice,
+#result {
+    margin: 10px 0;
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+#result {
+    padding: 10px 14px;
+    border-radius: 12px;
+    background: rgba(193, 185, 185, 0.14);
+    color: #fef08a;
+    
+    
+}
+
+#result.result.win {
+    color: #22c55e;
+    background: rgba(34, 197, 94, 0.18);
+    
+}
+
+#result.result.lose {
+    color: #ef4444;
+    background: rgba(239, 68, 68, 0.2);
+}
+
+#result.result.tie {
+    color: #fef08a;
+    background: rgba(250, 204, 21, 0.16);
+}
+
+#score {
+    display: block;
+    margin-top: 14px;
+    padding: 12px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.11);
+}
+
+#score p {
+    margin: 8px 0;
+    font-weight: 700;
+}
+
+#choices {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+button {
+    padding: 16px 20px;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    border: none;
+    border-radius: 16px;
+    background: #ffffff;
+    color: #111827;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.22);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+button:hover {
+    transform: translateY(-4px) scale(1.02);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+    background: #f3f4f6;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+img {
+    width: 90px;
+    height: 90px;
+    
+    border: none;
+    border-radius: 12px;
+}
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 2rem;
+    }
+
+    img {
+        width: 70px;
+        height: 70px;
+    }
+}
+
+.resetgame {
+    margin-top: 20px;
+    padding: 12px 24px;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    border: none;
+    border-radius: 12px;
+    background: #ef4444;
+    color: #ffffff;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
